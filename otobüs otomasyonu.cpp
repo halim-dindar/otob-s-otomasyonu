@@ -175,7 +175,7 @@ cin>> kimlik_no;
 			cout << "Yolcu Adi: "<< ylc.ad <<endl ;
 			cout << "Yolcu Soyadi: "<< ylc.soyad <<endl ;
 			cout << "Yolcu Kimlik No: "<< ylc.kimlik_no <<endl ;
-			cout << "Yolcunun Kalkacagý Yer: "<< ylc.nereden <<endl ;
+			cout << "Yolcunun KalkacagÃ½ Yer: "<< ylc.nereden <<endl ;
 			cout << "Yolcunun Gidecegi Yer : "<< ylc.nereye <<endl ;
 			if(ylc.cinsiyet=='e' || ylc.cinsiyet=='E')
 			cout << "Yolcunun Cinsiyeti: ERKEK " <<endl ;
@@ -217,7 +217,7 @@ void YolcuSil()
                  cout<<endl;
                  cout<<"Yolcunun";
                  cout<<"\nAdi : "<<ylc.ad;
-                  cout<<"\nSoyadý : "<<ylc.soyad<<endl;
+                  cout<<"\nSoyadÃ½ : "<<ylc.soyad<<endl;
                    cout<<"\nKimlik No : "<<ylc.kimlik_no<<endl;
                    cout<<"\nKalikis Yapacagi Yer : "<<ylc.nereden<<endl;
                    cout<<"\nGidecegi Yer : "<<ylc.nereye<<endl;
